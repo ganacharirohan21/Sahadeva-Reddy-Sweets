@@ -14,7 +14,7 @@ export default function ClientLayout({
   const { showCart } = useCart();
 
   return (
-    <div className="bg-zinc-950 text-white min-h-screen flex flex-col">
+    <div className="bg-amber-50 text-zinc-800 min-h-screen flex flex-col">
 
       {/* Header */}
       <Header />

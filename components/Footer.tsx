@@ -1,66 +1,114 @@
-"use client";
-
 import Link from "next/link";
-import { Instagram, Facebook, Twitter } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-zinc-900 border-t border-zinc-800 mt-20">
-      <div className="max-w-7xl mx-auto px-6 py-12 grid md:grid-cols-4 gap-10">
-        
+    <footer className="bg-amber-50 border-t border-orange-200">
+
+      <div className="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-4 gap-10">
+
         {/* Brand */}
         <div>
-          <h2 className="text-2xl font-bold text-amber-400">
+          <h2 className="text-xl font-bold text-orange-600 mb-4">
             SAHADEVA REDDY
           </h2>
-          <p className="text-gray-400 mt-4 text-sm">
+
+          <p className="text-zinc-600 leading-relaxed">
             Authentic Indian sweets made with tradition and love since 1985.
           </p>
         </div>
 
+
         {/* Quick Links */}
         <div>
-          <h3 className="text-lg font-semibold mb-4">Quick Links</h3>
-          <ul className="space-y-2 text-gray-400">
-            <li><Link href="/">Home</Link></li>
-            <li><Link href="/shop">Shop</Link></li>
-            <li><Link href="/about">About</Link></li>
-            <li><Link href="/contact">Contact</Link></li>
+          <h3 className="font-semibold text-zinc-800 mb-4">
+            Quick Links
+          </h3>
+
+          <ul className="space-y-2 text-zinc-600">
+
+            <li>
+              <Link href="/" className="hover:text-orange-500">
+                Home
+              </Link>
+            </li>
+
+            <li>
+              <Link href="/shop" className="hover:text-orange-500">
+                Shop
+              </Link>
+            </li>
+
+            <li>
+              <Link href="/about" className="hover:text-orange-500">
+                About
+              </Link>
+            </li>
+
+            <li>
+              <Link href="/contact" className="hover:text-orange-500">
+                Contact
+              </Link>
+            </li>
+
           </ul>
         </div>
 
+
         {/* Contact */}
         <div>
-          <h3 className="text-lg font-semibold mb-4">Contact</h3>
-          <p className="text-gray-400 text-sm">
-            Banjara Hills, Road No. 12 <br />
-            Hyderabad 500034 <br />
-            +91 40 2355 1234 <br />
-            info@sahadevareddysweets.com
+          <h3 className="font-semibold text-zinc-800 mb-4">
+            Contact
+          </h3>
+
+          <p className="text-zinc-600">
+            Banjara Hills, Road No. 12
+          </p>
+
+          <p className="text-zinc-600">
+            Hyderabad 500034
+          </p>
+
+          <p className="text-zinc-600 mt-2">
+            +91 40 2355 1234
+          </p>
+
+          <p className="text-zinc-600">
+            info@sahadevaredysweets.com
           </p>
         </div>
 
+
         {/* Social */}
         <div>
-          <h3 className="text-lg font-semibold mb-4">Follow Us</h3>
+          <h3 className="font-semibold text-zinc-800 mb-4">
+            Follow Us
+          </h3>
+
           <div className="flex gap-4">
-            <a href="#" className="bg-zinc-800 p-2 rounded-lg hover:bg-amber-500 hover:text-black transition">
-              <Instagram size={18} />
-            </a>
-            <a href="#" className="bg-zinc-800 p-2 rounded-lg hover:bg-amber-500 hover:text-black transition">
-              <Facebook size={18} />
-            </a>
-            <a href="#" className="bg-zinc-800 p-2 rounded-lg hover:bg-amber-500 hover:text-black transition">
-              <Twitter size={18} />
-            </a>
+
+            <div className="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center hover:bg-orange-200 cursor-pointer">
+              📷
+            </div>
+
+            <div className="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center hover:bg-orange-200 cursor-pointer">
+              👍
+            </div>
+
+            <div className="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center hover:bg-orange-200 cursor-pointer">
+              ▶
+            </div>
+
           </div>
         </div>
+
       </div>
 
+
       {/* Bottom */}
-      <div className="border-t border-zinc-800 text-center py-6 text-gray-500 text-sm">
-        © 2026 Sahadeva Reddy Sweets & Snacks. All rights reserved.
+      <div className="border-t border-orange-200 py-6 text-center text-zinc-600 text-sm">
+        © {new Date().getFullYear()} Sahadeva Reddy Sweets & Snacks. All rights reserved.
       </div>
+
     </footer>
   );
 }

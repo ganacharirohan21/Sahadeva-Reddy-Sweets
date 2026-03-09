@@ -9,9 +9,9 @@ export default function Header() {
   const { cartCount, setShowCart } = useCart();
 
   return (
-    <header className="sticky top-0 z-50 bg-black/90 backdrop-blur-xl border-b border-amber-500/10">
+    <header className="sticky top-0 z-50 bg-amber-50 backdrop-blur-xl border-b border-amber-500/10">
       <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
-        
+
         {/* Logo */}
         <Link href="/" className="relative group flex items-center">
 
@@ -44,7 +44,7 @@ export default function Header() {
             <Link
               key={item}
               href={item === "Home" ? "/" : `/${item.toLowerCase()}`}
-              className="text-gray-400 hover:text-amber-400 transition relative group"
+              className="text-zinc-700 hover:text-amber-400 transition relative group"
             >
               {item}
               <span className="absolute left-0 -bottom-2 w-0 h-[2px] bg-amber-500 group-hover:w-full transition-all duration-300"></span>
@@ -56,18 +56,21 @@ export default function Header() {
         <div className="flex items-center gap-6">
           <Search className="hidden md:block text-gray-400 hover:text-amber-400 cursor-pointer transition" />
 
-          <button
-            onClick={() => setShowCart(true)}
-            className="relative"
-          >
-            <ShoppingBag className="text-gray-400 hover:text-amber-400 transition" />
+<button
+  onClick={() => setShowCart(true)}
+  className="relative"
+>
+  <ShoppingBag
+    id="cart-icon"
+    className="text-gray-400 hover:text-amber-400 transition"
+  />
 
-            {cartCount > 0 && (
-              <span className="absolute -top-2 -right-2 bg-amber-500 text-black text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center">
-                {cartCount}
-              </span>
-            )}
-          </button>
+  {cartCount > 0 && (
+    <span className="absolute -top-2 -right-2 bg-amber-500 text-black text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center">
+      {cartCount}
+    </span>
+  )}
+</button>
         </div>
 
       </div>
